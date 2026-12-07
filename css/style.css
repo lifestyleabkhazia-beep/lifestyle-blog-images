@@ -235,6 +235,8 @@ table {
 }
 
 .logo__mark {
+  border-radius: 50%;
+  object-fit: cover;
   width: 42px;
   height: 42px;
   flex-shrink: 0;
