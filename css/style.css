@@ -1261,3 +1261,4 @@ table {
     text-align: center;
   }
 }
+.article-content figure img{max-height:720px;object-fit:cover}
